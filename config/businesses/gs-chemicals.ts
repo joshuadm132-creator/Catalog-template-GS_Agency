@@ -27,11 +27,11 @@ export const GSChemicals = {
      ============================================================ */
 
   contact: {
-    phone: "+263 (242) 691775 / 691658",
+    phone: "+263 691 775 / +263 691 658",
     mobile: "+263 713 788 934",
     // Secondary mobile from the profile — kept separate so the UI can show both
     mobileAlt: "+263 772 349 180",
-    whatsapp: "+263 71 378 8934",
+    whatsapp: "0713788934",
     // TODO: confirm whether these emails should all surface on the site
     email: "info@gschem.co.zw",
     emails: [
@@ -415,7 +415,7 @@ export const GSChemicals = {
       {
         title: "Contact",
         links: [
-          { label: "+263 (242) 691775 / 691658", href: "tel:+263242691775" },
+          { label: "+263 691 775", href: "tel:0242691775" },
           { label: "+263 713 788 934",             href: "tel:+263713788934" },
           { label: "+263 772 349 180",             href: "tel:+263772349180" },
           { label: "info@gschem.co.zw",             href: "mailto:info@gschem.co.zw" },

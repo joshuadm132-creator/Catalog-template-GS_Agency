@@ -18,13 +18,13 @@ export default function ProductCard({
 
   return (
     <div
-      className="
+      className={`
         group flex flex-col h-full
-        rounded-2xl border border-border bg-background
+        rounded-tr-2xl border border-border bg-background
         overflow-hidden
         transition-all duration-300
-        hover:border-primary/40 hover:shadow-lg
-      "
+        ${ product.featured ? "hover:border-blue-900 hover:shadow-blue-900/50 hover:shadow-lg" : "hover:border-primary/40 hover:shadow-lg"}
+      `}
     >
       {/* Image links to detail page */}
       <Link

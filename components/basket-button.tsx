@@ -62,7 +62,7 @@ export default function BasketButton({
       "
     >
       <BasketIcon className="w-5 h-5" />
-      <span className="hidden sm:inline text-sm font-medium">Basket</span>
+      <span className="hidden sm:inline text-sm font-medium">Quote Basket</span>
       {showCount && (
         <span
           className="
