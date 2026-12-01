@@ -18,7 +18,7 @@ export type BasketItem = {
 
 type BasketContextValue = {
   items: BasketItem[];
-  /** Total number of individual units (not lines) */
+  /** Total number of individual units */
   count: number;
   add: (productId: string, variantId: string | undefined, quantity?: number) => void;
   remove: (productId: string, variantId: string | undefined) => void;

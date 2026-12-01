@@ -98,11 +98,16 @@ export default function BasketClient() {
   document.body.removeChild(link);
 };
 
-  /* ---------- Confirmation state ---------- */
-
-  if (sent) {
-    return <QuoteSentConfirmation whatsappUrl={sentUrl ?? undefined} />;
-  }
+  useEffect(() => {
+    if (!hydrated) return;
+    // Find items where the product no longer exists
+    const invalidItems = items.filter((item) => !getProductById(item.productId));
+    
+    if (invalidItems.length > 0) {
+      // Remove them from the basket
+      invalidItems.forEach((item) => remove(item.productId, item.variantId));
+    }
+  }, [hydrated, items, remove]);
 
   /* ---------- Not hydrated yet ---------- */
 
@@ -113,6 +118,13 @@ export default function BasketClient() {
       </div>
     );
   }
+  /* ---------- Confirmation state ---------- */
+
+  if (sent) {
+    return <QuoteSentConfirmation whatsappUrl={sentUrl ?? undefined} />;
+  }
+
+
 
   /* ---------- Empty ---------- */
 

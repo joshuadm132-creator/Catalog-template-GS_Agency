@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { business } from "@/config/business";
-import AboutContent from "@/components/AboutContent";
 import StatsBand from "@/components/stats-band";
 import AwardsList from "@/components/awards-list";
 import CtaBand from "@/components/cta-band";

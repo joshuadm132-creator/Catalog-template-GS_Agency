@@ -7,7 +7,7 @@ import { themeToCssVars } from "@/config/ThemeToCSS";
 import { business } from "@/config/business";
 import { BasketProvider } from "@/components/basket-provider";
 import BasketButton from "@/components/basket-button";
-
+import FloatingContact from "@/components/floatingButton";
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
@@ -77,8 +77,9 @@ export default function RootLayout({
         <BasketProvider storageKey={`basket:${business.name}`}>
           <Nav />
           {children}
+          <FloatingContact />
           <Footer />
-          <BasketButton variant="floating" />
+          {/* <BasketButton variant="floating" /> */}
         </BasketProvider >
       </body>
     </html>
